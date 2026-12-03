@@ -1,0 +1,6 @@
+.ai-chat-history.json
+.ai-chat-history.json.tmp
+.published-*.json
+.published-*.json.tmp
+disabled-command-channels.json
+disabled-command-channels.json.tmp

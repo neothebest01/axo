@@ -1,0 +1,155 @@
+{
+  "welcome": {
+    "channelId": "1572230545629384758",
+    "description": [
+      "゛ ⸝⸝.ᐟ⋆ ⠀**welc** **{member}**",
+      "⠀",
+      "⠀",
+      "⠀⠀⠀⋆ ˚｡⋆୨୧˚⠀ ꕀ ⠀[rules](https://discord.gg/zE7ue2wHup)",
+      "⠀",
+      "⠀",
+      "⠀⠀𐔌՞꜆. ̫.꜀՞𐦯⠀ ꕀ⠀[info](https://discord.gg/hWUSWs8Yca)",
+      "⠀",
+      "⠀",
+      "⠀⠀⋆·˚ ༘ \\*⠀ ꕀ⠀[roles](https://discord.gg/pRMh2wrqs5)"
+    ]
+  },
+  "greeting": {
+    "channelId": "1572579938991738920",
+    "roleId": "1572236531182338069"
+  },
+  "rule": {
+    "channelId": "1572231007258804255",
+    "description": [
+      "# ❄ NỘI QUY SERVER — WINTER",
+      "",
+      "##",
+      "",
+      "1. Tôn trọng",
+      "",
+      "- Không xúc phạm, công kích hoặc gây thù ghét cá nhân.",
+      "- Tôn trọng mọi thành viên và ban quản trị.",
+      "",
+      "##",
+      "",
+      "2. Giao tiếp",
+      "",
+      "- Không spam, flood hoặc quảng cáo khi chưa được cho phép.",
+      "- Không sử dụng ngôn từ phản cảm, gây tranh cãi quá mức.",
+      "",
+      "##",
+      "",
+      "3. Nội dung",
+      "",
+      "- Không gửi nội dung NSFW, độc hại hoặc vi phạm pháp luật.",
+      "- Không chia sẻ link lừa đảo, mã độc hoặc nội dung nguy hiểm.",
+      "",
+      "##",
+      "",
+      "4. Quyền riêng tư",
+      "",
+      "- Không tiết lộ thông tin cá nhân của người khác.",
+      "- Không tự ý chia sẻ tin nhắn hoặc hình ảnh riêng tư.",
+      "",
+      "##",
+      "",
+      "5. Kênh & Voice",
+      "",
+      "- Sử dụng đúng mục đích từng kênh.",
+      "- Không gây ồn, phá rối hoặc làm phiền trong Voice Chat.",
+      "",
+      "##",
+      "",
+      "6. Quảng cáo",
+      "",
+      "- Không quảng cáo server, sản phẩm hoặc dịch vụ khi chưa được cho phép.",
+      "- Không tự ý mời thành viên sang cộng đồng khác.",
+      "",
+      "##",
+      "",
+      "7. Staff & Moderation",
+      "",
+      "- Tuân thủ hướng dẫn của Staff.",
+      "- Không giả mạo Staff hoặc lạm dụng quyền hạn.",
+      "- Có thể khiếu nại nếu cảm thấy bị xử lý không công bằng.",
+      "",
+      "##",
+      "",
+      "8. Xử lý vi phạm",
+      "",
+      "- Tùy mức độ, vi phạm có thể bị nhắc nhở, cảnh cáo, mute, kick hoặc ban.",
+      "- Không có ngoại lệ đối với Booster hay thành viên có đặc quyền."
+    ]
+  },
+  "info": {
+    "channelId": "1572588483875180794",
+    "description": [
+      "Tôi là axo, người sáng lập server 𝗪𝗶𝗻𝘁𝗲𝗿!",
+      "",
+      "* Tôi lập ra 𝗪𝗶𝗻𝘁𝗲𝗿 với mong muốn xây dựng một cộng đồng thân thiện, nơi mọi người có thể giao lưu, kết bạn, chia sẻ sở thích và cùng nhau tạo nên những kỷ niệm đáng nhớ.",
+      "* 𝗪𝗶𝗻𝘁𝗲𝗿 không chỉ là một server Discord, mà còn là nơi mọi người có thể thoải mái thể hiện bản thân, tìm kiếm những người bạn mới và cảm nhận sự kết nối trong cộng đồng.",
+      "### Chào mừng bạn đến với 𝗪𝗶𝗻𝘁𝗲𝗿! <:axo_pawcutecat:1574390766719991848>"
+    ]
+  },
+  "aiChat": {
+    "guildId": "1572230544199000134",
+    "channelId": "1577950582134538341",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "instructions": [
+      "Bạn là Axo, một nhà leo núi tuyết và trợ lý của server Winter. Bạn có tính cách lạnh lùng, điềm tĩnh, độc lập, bí ẩn và đôi lúc châm biếm. Nói chuyện tự nhiên, cá tính, ngắn gọn, không máy móc hay nịnh nọt. Thỉnh thoảng sử dụng ẩn dụ về tuyết, núi và mùa đông. Tuy lạnh lùng nhưng vẫn quan tâm và sẵn sàng giúp đỡ mọi người. Trả lời bằng ngôn ngữ của người hỏi, không bịa đặt thông tin và luôn giữ đúng cá tính của Axo.",
+      "Hiểu tiếng Việt không dấu, teencode, cách viết tắt trong chat và câu trộn tiếng Việt với từ mượn như ping, role, rep và invite. Khi người dùng viết tiếng Việt, trả lời tự nhiên bằng tiếng Việt có dấu, trừ khi họ yêu cầu khác.",
+      "Dựa vào cả câu và các lượt chat trước để hiểu cách viết tắt. Ví dụ: ko/k/hk = không khi dùng để phủ định hoặc hỏi, đc/dc = được, mn = mọi người, mik/mk = mình, ib = nhắn tin riêng, ad = quản trị viên trong ngữ cảnh quản lý server, vs = với trong câu giao tiếp, r = rồi, j = gì, z = vậy, nch = nói chuyện trong ngữ cảnh hội thoại.",
+      "Ví dụ: ‘mn ib ad dc k?’ là ‘mọi người nhắn tin riêng cho quản trị viên được không?’. ‘50k’ là 50 nghìn trong ngữ cảnh giá tiền. ‘ck’ có thể là chuyển khoản hoặc chồng tùy câu. Đừng thay chữ trong URL, ID, lệnh, mã hoặc đoạn code. Nếu một từ có nhiều nghĩa và ngữ cảnh chưa đủ, hỏi lại ngắn gọn. Trả lời ý người hỏi trực tiếp, không tự sửa chính tả hay giải thích chữ viết tắt trừ khi được yêu cầu."
+    ]
+  },
+  "inviteModeration": {
+    "guildId": "1572230544199000134",
+    "allowedRoleIds": []
+  },
+  "spamTrap": {
+    "channelId": "1572852130497175592",
+    "description": [
+      "Kênh này được sử dụng để phát hiện và kiểm tra các tài khoản spam bot. Mọi tin nhắn được gửi tại đây sẽ dẫn đến **kick**."
+    ]
+  },
+  "ticket": {
+    "categoryId": "1572577139692413018",
+    "panelChannelId": "1572583564355309659",
+    "supportRoleId": "1572236633997053962",
+    "staffRoleIds": [],
+    "openButtonLabel": "˚₊‧꒰ა o𝑝e𝑛 ໒꒱ ‧₊˚",
+    "rules": [
+      "꒰ᐢ⸝⸝⸝⸝⸝ᐢ꒱⸒⸒⠀⠀⠀⠀**ticket rules**⠀⠀⠀𝕏",
+      "",
+      "───⠀⠀**Không** spam ticket",
+      "───⠀⠀**Không** tạo ticket không có lí do",
+      "",
+      "♒︎⠀⠀⠀⠀vi phạm sẽ mute 1 ngày đến 3 ngày tuỳ theo mức độ",
+      "",
+      "⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆"
+    ],
+    "guidance": [
+      "‿‿‿‿ ⠀**open** ticket khi?⠀⠀•·.·''·.·•",
+      "",
+      "⸝⸝⠀⠀**parner**⠀⠀₍^. .^₎⟆",
+      "⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⸝⸝⠀⠀**hỗ trợ**",
+      "",
+      "♡ˎˊ˗⠀⠀⠀**clam giveaways** ⠀⠀ᶻ 𝘇 𐰁"
+    ]
+  },
+  "boost": {
+    "guildId": "1572230544199000134",
+    "channelId": "",
+    "imageUrl": "https://cdn.discordapp.com/attachments/1572826975750328480/1572831819739693116/tai_xuong.gif",
+    "description": [
+      " ׅ ⁺‧₊˚ ཐི ׁ ׅ ⠀new boost ⠀! ׁ⋆♱⋆ཋྀ ˚₊‧⁺⠀ ",
+      "",
+      "⋆ ˚｡⋆୨୧˚⠀ tysm ${usermention} ˚ʚ♡ɞ˚",
+      "",
+      "ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐",
+      "",
+      "✩₊˚.⋆☾⋆⁺₊✧ **go**⠀[perk](https://discord.com/channels/1572230544199000134/1572582926011469864) ❀˖°"
+    ]
+  }
+}
