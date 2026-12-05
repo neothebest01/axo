@@ -1,6 +1,6 @@
 # Axo
 
-Bot Discord có hệ thống ticket, kiểm duyệt lời mời và spam, tin nhắn chào thành viên, thông báo boost và trò chuyện AI.
+Bot Discord có hệ thống ticket, bẫy spam, tin nhắn chào thành viên, thông báo boost và trò chuyện AI.
 
 ## Cài đặt và chạy
 
@@ -33,12 +33,12 @@ Bot Discord có hệ thống ticket, kiểm duyệt lời mời và spam, tin nh
 | `welcome`, `greeting`, `boost` | Kênh chào mừng, vai trò được nhắc và thông báo boost |
 | `info`, `rule` | Kênh và nội dung bài đăng thông tin, nội quy |
 | `ticket` | Danh mục ticket, kênh đặt nút mở ticket và vai trò hỗ trợ |
-| `inviteModeration`, `spamTrap` | Vai trò được phép gửi lời mời Discord và kênh bẫy spam |
+| `spamTrap` | Kênh bẫy spam và nội dung cảnh báo |
 | `aiChat` | Máy chủ, kênh chat, nhà cung cấp, model và hướng dẫn trả lời |
 
 Dùng `GROQ_API_KEY` khi `aiChat.provider` là `groq`, hoặc `OPENAI_API_KEY` khi là `openai`. Chọn `aiChat.model` tương ứng. Bot phản hồi trong kênh AI đã cấu hình và khi được nhắc tên hoặc được trả lời trong các kênh khác của máy chủ AI.
 
-Cấp quyền theo các tính năng đang sử dụng. Các bài đăng cần quyền xem kênh, đọc lịch sử, gửi tin và nhúng liên kết. Ảnh chào mừng cần quyền đính kèm tệp. Ticket cần quyền quản lý kênh. Kiểm duyệt lời mời và bẫy spam cần quyền quản lý tin nhắn. Bẫy spam còn cần quyền đuổi thành viên và vai trò bot phải cao hơn vai trò của thành viên cần xử lý.
+Cấp quyền theo các tính năng đang sử dụng. Các bài đăng cần quyền xem kênh, đọc lịch sử, gửi tin và nhúng liên kết. Ảnh chào mừng cần quyền đính kèm tệp. Ticket cần quyền quản lý kênh. Bẫy spam cần quyền quản lý tin nhắn và đuổi thành viên. Vai trò bot phải cao hơn vai trò của thành viên cần xử lý.
 
 ## Lệnh
 
@@ -51,7 +51,7 @@ Cấp quyền theo các tính năng đang sử dụng. Các bài đăng cần qu
 
 Để tạo ticket, bấm nút mở ticket trong kênh đã đặt ở `ticket.panelChannelId`.
 
-Ví dụ, gõ `a?bot off` trong kênh chat rồi gõ `a?bot on` ngay tại đó để bật lại. Trạng thái được lưu theo từng kênh sau khi bot khởi động lại. AI chat, kiểm duyệt, thông báo tự động và các nút ticket tiếp tục hoạt động.
+Ví dụ, gõ `a?bot off` trong kênh chat rồi gõ `a?bot on` ngay tại đó để bật lại. Trạng thái được lưu theo từng kênh sau khi bot khởi động lại. AI chat, bẫy spam, thông báo tự động và các nút ticket tiếp tục hoạt động.
 
 ## Cấu trúc thư mục
 

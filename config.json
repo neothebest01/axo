@@ -103,10 +103,6 @@
       "Ví dụ: ‘mn ib ad dc k?’ là ‘mọi người nhắn tin riêng cho quản trị viên được không?’. ‘50k’ là 50 nghìn trong ngữ cảnh giá tiền. ‘ck’ có thể là chuyển khoản hoặc chồng tùy câu. Đừng thay chữ trong URL, ID, lệnh, mã hoặc đoạn code. Nếu một từ có nhiều nghĩa và ngữ cảnh chưa đủ, hỏi lại ngắn gọn. Trả lời ý người hỏi trực tiếp, không tự sửa chính tả hay giải thích chữ viết tắt trừ khi được yêu cầu."
     ]
   },
-  "inviteModeration": {
-    "guildId": "1572230544199000134",
-    "allowedRoleIds": []
-  },
   "spamTrap": {
     "channelId": "1572852130497175592",
     "description": [

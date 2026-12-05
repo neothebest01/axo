@@ -1,6 +1,6 @@
 require('dotenv').config();
 
-const { Client, Events, GatewayIntentBits, Partials } = require('discord.js');
+const { Client, Events, GatewayIntentBits } = require('discord.js');
 const loadCommands = require('./src/loaders/commands');
 const loadEvents = require('./src/loaders/events');
 
@@ -11,7 +11,6 @@ if (!token) {
   process.exitCode = 1;
 } else {
   const client = new Client({
-    partials: [Partials.Message],
     intents: [
       GatewayIntentBits.Guilds,
       GatewayIntentBits.GuildMembers,

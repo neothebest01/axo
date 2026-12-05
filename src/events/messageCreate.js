@@ -1,7 +1,6 @@
 const { Events, MessageType, RESTJSONErrorCodes } = require('discord.js');
 const { respondWithAi } = require('../features/ai-chat/aiChat');
 const { areCommandsDisabled } = require('../features/channel-commands');
-const { moderateDiscordInvite } = require('../features/moderation/inviteModeration');
 const { aiChat, spamTrap } = require('../../config.json');
 const { moderateSpamTrapMessage } = require('../features/moderation/spamTrap');
 
@@ -41,7 +40,6 @@ module.exports = {
       }
       return;
     }
-    if (await moderateDiscordInvite(message)) return;
     if (message.author.bot) return;
 
     if (isPrefixCommand) {
